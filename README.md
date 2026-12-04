@@ -221,6 +221,7 @@ Install **lite** for demos that use remote embeddings. Install full `requirement
 TA End Sem/
 ├── frontend/                      # Static workstation (served by FastAPI)
 │   ├── index.html
+│   ├── assets/               # logo, Ponyo mascot
 │   ├── css/styles.css
 │   └── js/
 │       ├── app.js                 # UI logic: ingest, library, ask
@@ -340,7 +341,7 @@ Database walkthrough: [backend/scripts/setup_db.md](backend/scripts/setup_db.md)
 ### Install (Windows PowerShell)
 
 ```powershell
-cd "D:\TA End Sem"
+cd "E:\AIDS\Sem 5\23AID472_Text_Analytics\TextAnalytics"
 py -3.11 -m venv .venv
 .\.venv\Scripts\Activate.ps1
 pip install -r backend\requirements-lite.txt
